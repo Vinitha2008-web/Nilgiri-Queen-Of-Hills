@@ -1,0 +1,272 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #f5f8f3;
+    color: #183d25;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #064e3b;
+    color: white;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a8e063;
+}
+
+/* Home Section */
+.hero {
+    height: 450px;
+    background-image:linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)),
+     url("image.avif");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    background-repeat:no repeat;
+}
+
+.hero-content {
+    color: white;
+    max-width: 450px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    font-style: italic;
+}
+
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #064e3b;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: #4d8b36;
+}
+
+/* Common Section Styling */
+section {
+    padding: 35px 5%;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 30px;
+    color: #bdd50a;
+    margin-bottom: 25px;
+}
+
+/* About Section */
+.about {
+    background-color: white;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.about-content img {
+    width: 40%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.about-content p {
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+/* Tourist Places */
+.place-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.place-card {
+    background-color: white;
+    width: 30%;
+    min-width: 220px;
+    text-align: center;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px #cccccc;
+}
+
+.place-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.place-card h3 {
+    background-color: #07552d;
+    color: white;
+    padding: 12px;
+}
+
+/* Attractions */
+.attractions {
+    background-color: #e8f3e6;
+    text-align: center;
+}
+
+.attractions ul {
+    list-style: none;
+}
+
+.attractions li {
+    font-size: 20px;
+    padding: 10px;
+}
+
+/* Culture Section */
+.culture {
+    background-color: white;
+}
+
+.culture-content {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.culture-content p {
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+.culture-content img {
+    width: 40%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Gallery */
+.gallery {
+    background-color: #edf5ec;
+}
+
+.gallery-container {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.gallery-container img {
+    width: calc(25% - 12px);
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Footer */
+footer {
+    background-color: #064e3b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 2;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .hero {
+        height: 350px;
+        padding: 25px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .about-content,
+    .culture-content {
+        flex-direction: column;
+    }
+
+    .about-content img,
+    .culture-content img {
+        width: 100%;
+    }
+
+    .place-card {
+        width: 100%;
+    }
+
+    .gallery-container img {
+        width: calc(50% - 8px);
+    }
+}
+
+@media (max-width: 450px) {
+    .gallery-container img {
+        width: 100%;
+    }
+}
